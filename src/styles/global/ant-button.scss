@@ -1,0 +1,18 @@
+.ant-btn {
+  line-height: 3;
+
+  article {
+    line-height: 3;
+  }
+
+  .ant-btn-icon {
+    display: flex;
+  }
+}
+
+.ant-btn-icon,
+.ant-float-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,26 @@
+.chat-promts {
+  height: 100%;
+  margin-block: 16px;
+}
+
+.ant-promts-content {
+  .ant-promts-label {
+    .ant-space {
+      flex-direction: column;
+      gap: 7px;
+
+      span {
+        font-size: 18px;
+      }
+    }
+  }
+
+  .ant-promts-item {
+    border: 1px solid #f0f0f0c0 !important;
+  }
+
+  .ant-promts-desc {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}

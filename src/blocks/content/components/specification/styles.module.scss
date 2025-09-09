@@ -1,0 +1,155 @@
+.specification-wrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: auto;
+  border-radius: 4px;
+  border: 1px solid var(--color-table-border);
+
+  * {
+    border-color: var(--color-table-border) !important;
+  }
+}
+
+.spec-table {
+  display: flex;
+  flex-direction: column;
+  margin-top: 14px;
+}
+
+.spec-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-header-row {
+  display: flex;
+  // border-top: 1px solid;
+}
+
+.tr,
+.spec-header-row {
+  border-bottom: 1px solid;
+}
+
+.th,
+.td {
+  flex: 1;
+
+  &:nth-child(1),
+  &:nth-child(2) {
+    flex: 0 0 70px;
+    // border-left: 1px solid;
+  }
+
+  &:nth-child(1) {
+    position: relative;
+    z-index: 10;
+    left: 0;
+    margin-top: 0;
+    opacity: 1;
+  }
+
+  &:not(:last-child) {
+    border-right: 1px solid;
+  }
+}
+
+.th {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  height: var(--height-table-th);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+  color: var(--color-table-th);
+  background-color: var(--color-table-th-bg);
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+
+  &:nth-child(1) {
+    opacity: 0;
+  }
+
+}
+
+.spec-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-row {
+  display: flex;
+}
+
+.td {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.spec-input {
+  min-height: 50px !important;
+  border: none;
+  border-radius: 0;
+  text-align: center;
+  background-color: transparent !important;
+  resize: none !important;
+  padding: 13px 8px;
+  max-height: 200px;
+  overflow: auto;
+  outline: none;
+  box-shadow: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.selected {
+  position: relative;
+
+  &:before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: calc(100% - 1px);
+    height: calc(100% - 1px);
+    border: 1px solid var(--color-selection);
+    background-color: var(--color-selection-bg);
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  .actions-row {
+    opacity: 0;
+  }
+
+  .spec-row:hover .actions-row {
+    opacity: 1;
+  }
+
+  .th,
+  .td {
+
+    &:nth-child(1) {
+      position: absolute;
+      z-index: 10;
+      left: -30px;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-color: transparent !important;
+    }
+  }
+}

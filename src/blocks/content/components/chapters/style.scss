@@ -1,0 +1,24 @@
+.chapters-numbered {
+    [data-chapter-id] {
+        counter-increment: section;
+
+        .chapter-name {
+            >div::before {
+                content: counter(section) '. ';
+            }
+        }
+
+        [data-diff-container],
+        .chapter-description {
+            >div {
+                counter-increment: item;
+
+                &::before {
+                    content: counter(section) '.' counter(item) '. ';
+                }
+            }
+        }
+
+
+    }
+}

@@ -1,0 +1,1 @@
+export { Promt } from './promt';

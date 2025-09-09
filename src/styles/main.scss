@@ -1,0 +1,151 @@
+@use 'global/ant-select' as *;
+@use 'global/ant-promt.scss' as *;
+@use 'global/ant-button.scss' as *;
+@use 'global/ant-sender.scss' as *;
+@use 'global/ant-skeleton.scss' as *;
+@use 'global/ant-other.scss' as *;
+@use 'common/table.scss' as *;
+@use 'common/diff.scss' as *;
+@use 'utils.scss' as *;
+@use 'fonts/exo-2.scss' as *;
+@use 'fonts/onest.scss' as *;
+
+// @import 'uno.css';
+
+html,
+body {
+  margin: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+:root {
+  --color-scrollbar: rgba(210, 210, 210, 0.15);
+  --color-scrollbar-darken: rgba(210, 210, 210, 0.5);
+  --color-scrollbar-thumb: rgba(0, 0, 0, 0.2);
+  --color-scrollbar-thumb-hover: rgba(0, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-scrollbar-darken);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-scrollbar-darken) transparent;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+  scrollbar-color: transparent transparent;
+  scrollbar-gutter: stable;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.chapter-description {
+  margin: 0;
+  min-width: 100px;
+  max-height: 1200px;
+  overflow-y: auto;
+  font-weight: 400;
+  font-size: 15px;
+  color: #212529;
+  outline: none;
+  cursor: text;
+  border-bottom: 1px solid transparent;
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d4 transparent;
+
+  >div {
+    display: block;
+
+    +div {
+      margin-top: 0.6em;
+    }
+  }
+
+  &.empty {
+    border-bottom: 1px solid #e7e7e7;
+  }
+}
+
+.highlight {
+  animation: highlight 1s ease-out;
+  border-radius: 12px !important;
+}
+
+@keyframes highlight {
+
+  0%,
+  50% {
+    background-color: var(--color-highlight);
+  }
+
+  100% {
+    background-color: transparent;
+  }
+}
+
+.break {
+  display: block;
+  height: 0.5em;
+  user-select: none;
+  pointer-events: none;
+}
+
+kbd {
+  margin: 0 1px;
+  padding: 0.2em 0.4em;
+  font-size: 0.9em;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(5, 5, 5, 0.06);
+  border-radius: 4px;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}

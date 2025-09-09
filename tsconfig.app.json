@@ -1,0 +1,74 @@
+{
+  "compilerOptions": {
+    "forceConsistentCasingInFileNames": false,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "baseUrl": "./src",
+    "allowJs": true,
+    "checkJs": true,
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": false,
+    "paths": {
+      "@api": [
+        "api"
+      ],
+      "@api/*": [
+        "api/*"
+      ],
+      "@store": [
+        "store"
+      ],
+      "@toggles": [
+        "toggles"
+      ],
+      "@blocks/*": [
+        "blocks/*"
+      ],
+      "@ui/*": [
+        "shared/ui/*"
+      ],
+      "@models/*": [
+        "shared/models/*"
+      ],
+      "@utils": [
+        "shared/utils"
+      ],
+      "@utils/*": [
+        "shared/utils/*"
+      ],
+      "@hooks/*": [
+        "shared/hooks/*"
+      ],
+      "@shared/*": [
+        "shared/*"
+      ],
+      "@styles/*": [
+        "styles/*"
+      ]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "__mocks__/**/*"
+  ]
+}
